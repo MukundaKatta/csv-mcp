@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MukundaKatta/csv",
+  "description": "MCP server: parse and stringify CSV (RFC 4180). Header rows, quoting, custom delimiters.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/MukundaKatta/csv-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/MukundaKatta/csv-mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@mukundakatta/csv-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
